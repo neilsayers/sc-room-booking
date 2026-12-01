@@ -109,7 +109,7 @@ final class RoomDetail
                                         <?php if ($price['contact_for_pricing']) : ?>
                                             <?php echo \esc_html__('Contact us', 'sc-room-bookings'); ?>
                                         <?php else : ?>
-                                            &pound;<?php echo \esc_html($price['amount']); ?> <?php echo \esc_html($price['unit_label']); ?>
+                                            &pound;<?php echo \esc_html(\SCRoomBookings\Support\Price::format($price['amount'])); ?> <?php echo \esc_html($price['unit_label']); ?>
                                         <?php endif; ?>
                                     </td>
                                 </tr>

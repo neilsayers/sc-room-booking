@@ -83,7 +83,7 @@ final class RoomCard
             return null;
         }
 
-        $formatted = \rtrim(\rtrim(\number_format($cheapest['amount'], 2), '0'), '.');
+        $formatted = \SCRoomBookings\Support\Price::format($cheapest['amount']);
 
         /* translators: 1: price, 2: unit (e.g. "per hour"). */
         return \sprintf(__('From £%1$s %2$s', 'sc-room-bookings'), $formatted, $cheapest['unit_label']);
